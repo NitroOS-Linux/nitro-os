@@ -35,3 +35,9 @@ if [ -f ./nitro-os-release.sh ]; then
   sudo install -m 0755 ./nitro-os-release.sh /usr/local/bin/nitro-os-release.sh
   sudo /usr/local/bin/nitro-os-release.sh
 fi
+
+# Nitro OS compact pixmaps branding
+if [ -f ./apply-pixmaps.sh ]; then
+  sudo install -m 0755 ./apply-pixmaps.sh /usr/local/share/nitro-os/apply-pixmaps.sh
+  sudo /usr/local/share/nitro-os/apply-pixmaps.sh "$(pwd)/panel-mod/icons/512x512/apps/nitro-n-red.png"
+fi
