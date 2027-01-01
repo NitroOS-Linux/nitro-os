@@ -29,3 +29,9 @@ pkill -f nitro-mon.conf 2>/dev/null || true
 nohup conky -c "$HOME/.config/conky/nitro-mon.conf" >/dev/null 2>&1 &
 
 echo "Готово! Nitro OS применена."
+
+# Nitro OS branding & distributor icons
+if [ -f ./nitro-os-release.sh ]; then
+  sudo install -m 0755 ./nitro-os-release.sh /usr/local/bin/nitro-os-release.sh
+  sudo /usr/local/bin/nitro-os-release.sh
+fi
