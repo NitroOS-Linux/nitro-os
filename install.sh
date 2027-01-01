@@ -41,3 +41,10 @@ if [ -f ./apply-pixmaps.sh ]; then
   sudo install -m 0755 ./apply-pixmaps.sh /usr/local/share/nitro-os/apply-pixmaps.sh
   sudo /usr/local/share/nitro-os/apply-pixmaps.sh "$(pwd)/panel-mod/icons/512x512/apps/nitro-n-red.png"
 fi
+
+# Nitro OS DNF post-transaction branding hook
+if [ -f ./dnf-hooks/nitro-os.action ]; then
+  sudo dnf install -y python3-dnf-plugin-post-transaction-actions 2>/dev/null || true
+  sudo mkdir -p /etc/dnf/plugins/post-transaction-actions.d
+  sudo install -m 0644 ./dnf-hooks/nitro-os.action /etc/dnf/plugins/post-transaction-actions.d/nitro-os.action
+fi

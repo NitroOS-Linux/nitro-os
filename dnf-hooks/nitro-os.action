@@ -1,0 +1,3 @@
+[main]
+fedora-release-*:out:/usr/local/bin/nitro-os-release.sh
+fedora-logos:out:/usr/local/share/nitro-os/apply-pixmaps.sh /home/andrey/nitro-os/panel-mod/icons/512x512/apps/nitro-n-red.png
