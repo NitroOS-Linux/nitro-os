@@ -1,0 +1,14 @@
+@import url("resource:///org/gnome/shell/theme/gnome-shell.css");
+
+#dashtodockContainer .show-apps .show-apps-icon,
+#dashtodockContainer .show-apps .overview-icon {
+  background-image: url("file://$HOME/.local/share/icons/hicolor/512x512/apps/nitro-n-red.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  color: transparent;
+  icon-size: 58px;
+  width: 58px;
+  height: 58px;
+  padding: 0;
+}

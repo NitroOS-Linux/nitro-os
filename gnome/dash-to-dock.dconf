@@ -1,0 +1,14 @@
+[/]
+apply-custom-theme=true
+background-color='rgb(20,20,24)'
+background-opacity=0.45000000000000001
+click-action='minimize-or-previews'
+custom-background-color=true
+custom-theme-shrink=true
+dash-max-icon-size=48
+dock-position='LEFT'
+extend-height=true
+show-apps-at-top=true
+show-show-apps-button=true
+show-trash=true
+transparency-mode='FIXED'

@@ -1,0 +1,8 @@
+[org/gnome/desktop/interface]
+color-scheme='prefer-dark'
+font-name='Inter 10'
+icon-theme='Colloid-Green-Dark'
+
+[org/gnome/desktop/background]
+picture-uri='file:///usr/share/backgrounds/nitro-os-gdm.png'
+picture-uri-dark='file:///usr/share/backgrounds/nitro-os-gdm.png'

@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+cpu_t=$(sensors 2>/dev/null | awk '/Tctl:/ {print $2; exit}')
+gpu_t=$(sensors 2>/dev/null | awk '/edge:/ {gsub(/\+/,""); print $2; exit}')
+gpu_u=$(cat /sys/class/drm/card1/device/gpu_busy_percent 2>/dev/null || echo 0)
+ram_p=$(awk '/MemTotal/{t=$2}/MemAvailable/{a=$2}END{printf "%.0f%%", (t-a)*100/t}' /proc/meminfo)
+echo "CPU ${cpu_t:-?} | GPU ${gpu_t:-?} ${gpu_u}% | RAM ${ram_p}"

@@ -1,0 +1,3 @@
+#panel { background-color: rgba(18, 12, 14, 0.92); border-bottom: 1px solid rgba(201, 42, 42, 0.45); }
+#dash, .dash-background { background-color: rgba(18, 12, 14, 0.88); border-color: rgba(201, 42, 42, 0.35); }
+.app-well-app.focused .overview-icon, .app-well-app:hover .overview-icon { background-color: rgba(158, 27, 27, 0.35); }

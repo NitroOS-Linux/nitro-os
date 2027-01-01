@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Nitro OS
+Exec=gdbus call --session --dest org.gnome.Shell --object-path /org/gnome/Shell --method org.gnome.Shell.Eval 'Main.overview.showApps()'
+Icon=nitro-n-red
+Terminal=false
+Categories=System;
